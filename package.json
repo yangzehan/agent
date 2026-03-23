@@ -1,0 +1,49 @@
+{
+  "name": "feishu-codex-mvp",
+  "version": "1.0.0",
+  "description": "Multi-provider dashboard bootstrap with typed client and server shells.",
+  "private": true,
+  "main": "server/src/index.ts",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import tsx server/src/index.ts",
+    "start": "NODE_ENV=production node --env-file-if-exists=.env --import tsx server/src/index.ts",
+    "dev:dashboard": "npm run dev",
+    "dev:server": "node --env-file-if-exists=.env --import tsx server/src/index.ts",
+    "dev:client": "vite",
+    "build": "npm run lint && vite build",
+    "test": "npm run test:vitest",
+    "test:vitest": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.59.0",
+    "@tanstack/react-query": "5.90.5",
+    "fastify": "^5.6.1",
+    "react": "^19.2.0",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6",
+    "tsx": "^4.20.6",
+    "zod": "^4.1.11"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^24.7.2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "happy-dom": "^20.0.10",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^4.1.0"
+  }
+}

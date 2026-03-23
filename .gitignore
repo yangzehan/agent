@@ -1,0 +1,9 @@
+node_modules/
+.env
+.data/
+npm-debug.log*
+.worktrees/
+.superpowers/
+dist/
+docs/superpowers/plans/
+.idea/
